@@ -12,4 +12,4 @@ You want to add this line to the end of the file.  There will already be two ent
 
 `https://raw.githubusercontent.com/shinji257/unraid_pkgs/main/slackware64-current/ shinji257`
 
-To commend lines at a `#` at the start of it.
+To comment lines add a `#` at the start of it.
