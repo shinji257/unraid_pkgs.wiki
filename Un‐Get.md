@@ -1,4 +1,4 @@
-ich777 created a wonderful command line package management tool called un-get.
+ich777 created a wonderful command line package management tool called un-get.  Per the dev this is intended for advanced users.
 
 # Installation of un-get 
 Install this package file for un-get.  You can provide the raw link directly on the Unraid user interface where you go to install plugins rather than downloading and pointing to it locally if you wish.
